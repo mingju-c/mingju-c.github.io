@@ -70,8 +70,8 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
-  font-size: 15px;
-  line-height: 1.7;
+  font-size: 15.5px;
+  line-height: 1.72;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -94,7 +94,7 @@ strong {
 
 /* Top Full-Width Header Bar */
 .site-header {
-  max-width: 1060px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 26px 32px 16px;
   display: flex;
@@ -106,12 +106,12 @@ strong {
 
 /* Layout Shell (Minimal-Light Signature Two-Column) */
 .page-shell {
-  max-width: 1060px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 36px 32px 72px;
   display: grid;
-  grid-template-columns: 248px minmax(0, 1fr);
-  gap: 56px;
+  grid-template-columns: 272px minmax(0, 1fr);
+  gap: 60px;
   align-items: start;
 }
 
@@ -130,8 +130,8 @@ strong {
 }
 
 .avatar {
-  width: 132px;
-  height: 132px;
+  width: 148px;
+  height: 148px;
   border-radius: 50%;
   object-fit: cover;
   display: block;
@@ -377,7 +377,7 @@ strong {
 
 /* About — aligned beside full sidebar (avatar down to social icons) */
 .bio {
-  min-height: 382px;
+  min-height: 396px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -389,7 +389,7 @@ strong {
 .bio p {
   margin: 0 0 14px;
   color: var(--text);
-  font-size: 0.96rem;
+  font-size: 0.98rem;
   line-height: 1.78;
 }
 
@@ -504,10 +504,10 @@ strong {
 
 .pub-item {
   display: grid;
-  grid-template-columns: 206px minmax(0, 1fr);
-  gap: 22px;
+  grid-template-columns: 256px minmax(0, 1fr);
+  gap: 26px;
   align-items: start;
-  padding-bottom: 24px;
+  padding-bottom: 26px;
   border-bottom: 1px solid var(--border);
 }
 

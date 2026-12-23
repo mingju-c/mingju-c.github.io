@@ -30,7 +30,7 @@
     toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
   }
 
-  // 3. Copy email button
+  // 3. Copy email & WeChat buttons
   const emailBtn = document.getElementById('copy-email');
   if (emailBtn) {
     emailBtn.addEventListener('click', () => {
@@ -38,6 +38,18 @@
       if (navigator.clipboard && email) {
         navigator.clipboard.writeText(email).then(() => {
           showToast('Email copied: ' + email);
+        });
+      }
+    });
+  }
+
+  const wechatBtn = document.getElementById('copy-wechat');
+  if (wechatBtn) {
+    wechatBtn.addEventListener('click', () => {
+      const wechat = wechatBtn.getAttribute('data-wechat');
+      if (navigator.clipboard && wechat) {
+        navigator.clipboard.writeText(wechat).then(() => {
+          showToast('WeChat ID copied: ' + wechat);
         });
       }
     });

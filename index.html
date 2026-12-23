@@ -115,11 +115,11 @@
         <ul class="news-list">
           <li class="news-item">
             <span class="news-date">2026.12</span>
-            <span class="news-text">Two papers (<a href="https://deliverbench.github.io/" target="_blank" rel="noopener"><strong>DeliverBench</strong></a> and <strong>ProfessionalBench</strong>) were accepted!</span>
+            <span class="news-text">🎉 Two papers (<a href="https://deliverbench.github.io/" target="_blank" rel="noopener"><strong>DeliverBench</strong></a> and <strong>ProfessionalBench</strong>) were accepted to <span class="highlight-inline">ICLR 2027</span>!</span>
           </li>
           <li class="news-item">
             <span class="news-date">2026.10</span>
-            <span class="news-text">Two papers (<strong>HarnessForge</strong> and <strong>GEAR</strong>) were accepted to <span class="highlight-inline">EMNLP 2026 Oral</span>, and <strong>HarnessForge</strong> received the <span class="highlight-inline">SAC Highlight Award</span>!</span>
+            <span class="news-text">🔥 Two papers (<strong>HarnessForge</strong> and <strong>GEAR</strong>) were accepted to <span class="highlight-inline">EMNLP 2026 Oral</span>, and <strong>HarnessForge</strong> received the <span class="highlight-inline">SAC Highlight Award</span>!</span>
           </li>
         </ul>
       </section>
@@ -134,12 +134,52 @@
         <div class="pub-filters" role="tablist" aria-label="Filter publications">
           <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
           <button class="filter-btn" type="button" data-filter="first">First / Co-First (5)</button>
-          <button class="filter-btn" type="button" data-filter="published">Published (2)</button>
-          <button class="filter-btn" type="button" data-filter="preprint">Preprints (6)</button>
+          <button class="filter-btn" type="button" data-filter="published">Published (3)</button>
+          <button class="filter-btn" type="button" data-filter="preprint">Preprints (5)</button>
         </div>
 
         <div class="pub-list">
-          <!-- 1. HarnessForge (EMNLP 2026 Oral + SAC Highlight) -->
+          <!-- 1. DeliverBench (ICLR 2027, Co-First) -->
+          <article class="pub-item" data-category="published first">
+            <div class="pub-thumb" data-title="DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects">
+              <span class="venue-badge">ICLR 2027</span>
+              <img src="./assets/img/papers/deliverbench.png" alt="DeliverBench overview diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">
+                  DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Yumou Liu*, <span class="me">Mingju Chen*</span>, Zhoufutu Wen*, Qianyu Yang, Zijie Wang, Sihan Chen, et al., Xuanhe Zhou, Fan Wu
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">International Conference on Learning Representations (ICLR), 2027</span>
+              </div>
+              <p class="pub-tldr">
+                Evaluates end-to-end project delivery across 11 realistic multi-stage professional projects reconstructed with 13 domain experts.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://deliverbench.github.io/" target="_blank" rel="noopener">Project</a>
+                <a class="pub-link" href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
+                <a class="pub-link" href="https://huggingface.co/datasets/deliverbench/DeliverBench" target="_blank" rel="noopener">Dataset</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-deliverbench">BibTeX</button>
+              </div>
+              <div id="bib-deliverbench" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@inproceedings{liu2027deliverbench,
+  title     = {DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects},
+  author    = {Liu, Yumou and Chen, Mingju and Wen, Zhoufutu and Yang, Qianyu and Wang, Zijie and Chen, Sihan and others},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. HarnessForge (EMNLP 2026 Oral + SAC Highlight) -->
           <article class="pub-item" data-category="published first">
             <div class="pub-thumb" data-title="HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems">
               <span class="venue-badge">EMNLP 2026</span>
@@ -187,7 +227,7 @@
             </div>
           </article>
 
-          <!-- 2. GEAR (EMNLP 2026 Oral) -->
+          <!-- 3. GEAR (EMNLP 2026 Oral) -->
           <article class="pub-item" data-category="published">
             <div class="pub-thumb" data-title="Mitigating False Credit Propagation: Probabilistic Graphical Reward Aggregation for Rubric-Based Reinforcement Learning">
               <span class="venue-badge">EMNLP 2026</span>
@@ -228,46 +268,6 @@
   url       = "https://aclanthology.org/2026.emnlp-main.1933/",
   doi       = "10.18653/2026.emnlp-main.1933",
   pages     = "43980--44003"
-}</pre>
-              </div>
-            </div>
-          </article>
-
-          <!-- 3. DeliverBench (Co-First) -->
-          <article class="pub-item" data-category="preprint first">
-            <div class="pub-thumb" data-title="DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects">
-              <span class="venue-badge preprint">arXiv 2026</span>
-              <img src="./assets/img/papers/deliverbench.png" alt="DeliverBench overview diagram" loading="lazy" />
-            </div>
-            <div class="pub-body">
-              <h3 class="pub-title">
-                <a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">
-                  DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects
-                </a>
-              </h3>
-              <p class="pub-authors">
-                Yumou Liu*, <span class="me">Mingju Chen*</span>, Zhoufutu Wen*, Qianyu Yang, Zijie Wang, Sihan Chen, et al., Xuanhe Zhou, Fan Wu
-              </p>
-              <div class="pub-venue-row">
-                <span class="pub-venue-name">arXiv preprint arXiv:2611.03412, 2026</span>
-              </div>
-              <p class="pub-tldr">
-                Evaluates end-to-end project delivery across 11 realistic multi-stage professional projects reconstructed with 13 domain experts.
-              </p>
-              <div class="pub-links">
-                <a class="pub-link" href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">arXiv</a>
-                <a class="pub-link" href="https://deliverbench.github.io/" target="_blank" rel="noopener">Project</a>
-                <a class="pub-link" href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
-                <a class="pub-link" href="https://huggingface.co/datasets/deliverbench/DeliverBench" target="_blank" rel="noopener">Dataset</a>
-                <button class="pub-link bibtex-toggle" type="button" data-target="bib-deliverbench">BibTeX</button>
-              </div>
-              <div id="bib-deliverbench" class="bibtex-box">
-                <button class="bibtex-copy" type="button">Copy</button>
-                <pre>@article{liu2026deliverbench,
-  title   = {DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects},
-  author  = {Liu, Yumou and Chen, Mingju and Wen, Zhoufutu and Yang, Qianyu and Wang, Zijie and Chen, Sihan and others},
-  journal = {arXiv preprint arXiv:2611.03412},
-  year    = {2026}
 }</pre>
               </div>
             </div>

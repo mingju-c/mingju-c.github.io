@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mingju Chen (陈铭举) | Beihang University</title>
+  <meta name="description" content="Mingju Chen (陈铭举) — M.S. student in Artificial Intelligence at Beihang University (BUAA). Research on LLM Agents, Agentic RL, Harness-Policy Co-Evolution, and Long-Horizon Agent Benchmarks." />
+  <meta name="keywords" content="Mingju Chen, 陈铭举, Beihang University, BUAA, LLM Agents, Agentic RL, HarnessForge, AlignOPSD, DeliverBench, EMNLP 2026" />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- ==================== Left Sticky Sidebar ==================== -->
+    <aside class="sidebar">
+      <div class="avatar-wrap">
+        <img class="avatar" src="./assets/img/avatar.jpg" alt="Mingju Chen (陈铭举)" />
+      </div>
+
+      <h1 class="profile-name">Mingju Chen</h1>
+      <p class="profile-cn">陈铭举</p>
+
+      <p class="profile-role">M.S. Student in Artificial Intelligence</p>
+      <p class="profile-affil">
+        <a href="https://www.buaa.edu.cn/" target="_blank" rel="noopener">School of AI, Beihang University</a>
+      </p>
+      <p class="profile-location">Beijing, China</p>
+
+      <button id="copy-email" class="email-btn" data-copy="mingju0303@163.com" title="Click to copy email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+        <span>mingju0303@163.com</span>
+      </button>
+
+      <div class="social-icons" aria-label="Academic and social profiles">
+        <!-- Google Scholar -->
+        <a class="social-link" href="https://scholar.google.com/citations?user=TGnHaq0AAAAJ" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14Zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5 12 0Z"/>
+          </svg>
+        </a>
+        <!-- GitHub -->
+        <a class="social-link" href="https://github.com/mingju-c" target="_blank" rel="noopener" title="GitHub (@mingju-c)" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+        </a>
+        <!-- Hugging Face -->
+        <a class="social-link" href="https://huggingface.co/mingju0303" target="_blank" rel="noopener" title="Hugging Face (@mingju0303)" aria-label="Hugging Face">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-3.25 7.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm6.5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 17.5c-2.33 0-4.32-1.45-5.12-3.5h1.67c.69 1.19 1.97 2 3.45 2s2.76-.81 3.45-2h1.67c-.8 2.05-2.79 3.5-5.12 3.5z"/>
+          </svg>
+        </a>
+        <!-- Email mailto -->
+        <a class="social-link" href="mailto:mingju0303@163.com" title="Send Email" aria-label="Send Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div>
+        <a id="xhs-pill" class="xhs-pill" data-handle="五道口夜神" href="https://www.xiaohongshu.com/search_result?keyword=%E4%BA%94%E9%81%93%E5%8F%A3%E5%A4%9C%E7%A5%9E&type=51" target="_blank" rel="noopener" title="在小红书搜索「五道口夜神」（点击同时复制昵称）">
+          <span class="xhs-dot" aria-hidden="true"></span>
+          <span>小红书 · 五道口夜神</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ==================== Right Main Content ==================== -->
+    <main class="main-content">
+      <div class="top-bar">
+        <nav class="top-nav" aria-label="Section navigation">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle" type="button" title="Toggle light/dark mode" aria-label="Toggle light/dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- About Me -->
+      <section id="about" class="section bio">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <p>
+          I am a Master's student in Artificial Intelligence at the <strong>School of Artificial Intelligence, Beihang University (BUAA)</strong> (2025–present). Previously, I received my B.S. in Information and Computing Science from the <strong>School of Mathematical Sciences, Ocean University of China (OUC)</strong> in 2025. Alongside my graduate studies, I currently work as a Data Algorithm Engineer at <strong>Humanlaya</strong>, and previously interned as an AI Algorithm Application Engineer at <strong>Shopee</strong>.
+        </p>
+        <p>
+          My research centers on building <strong>adaptive, self-evolving LLM agents</strong> capable of solving long-horizon, real-world tasks—spanning joint harness–policy co-evolution, rubric-based credit assignment and on-policy distillation for agentic RL, agentic memory &amp; wide search, and realistic multi-stage project evaluation.
+        </p>
+        <div class="interests-list" aria-label="Research interests">
+          <span class="interest-chip">LLM Agents</span>
+          <span class="interest-chip">Agentic RL &amp; Credit Assignment</span>
+          <span class="interest-chip">Harness–Policy Co-Evolution</span>
+          <span class="interest-chip">On-Policy Distillation</span>
+          <span class="interest-chip">Long-Horizon Evaluation</span>
+        </div>
+      </section>
+
+      <!-- News -->
+      <section id="news" class="section">
+        <div class="section-header">
+          <h2 class="section-title">News</h2>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">2026.11</span>
+            <span class="news-text">Released <a href="https://deliverbench.github.io/" target="_blank" rel="noopener"><strong>DeliverBench</strong></a>, a benchmark for evaluating AI agents on realistic multi-stage professional project delivery.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.10</span>
+            <span class="news-text">Two papers (<strong>HarnessForge</strong> and <strong>GEAR</strong>) were presented as <span class="highlight-inline">EMNLP 2026 Oral</span> talks, and <strong>HarnessForge</strong> received the <span class="highlight-inline">SAC Highlight Award</span>!</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.09</span>
+            <span class="news-text">Released <a href="https://arxiv.org/abs/2609.33391" target="_blank" rel="noopener"><strong>AlignOPSD</strong></a> (<em>Beyond Timestamps</em>), introducing decision-aligned on-policy distillation for long-horizon agents.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.06</span>
+            <span class="news-text">Joined <strong>Humanlaya</strong> as a Data Algorithm Engineer.</span>
+          </li>
+          <li class="news-item">
+            <span class="news-date">2026.04</span>
+            <span class="news-text">Joined <strong>Shopee</strong> as an AI Algorithm Application Engineer intern.</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Publications -->
+      <section id="publications" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Publications</h2>
+          <span class="section-note">* denotes equal contribution</span>
+        </div>
+
+        <div class="pub-filters" role="tablist" aria-label="Filter publications">
+          <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
+          <button class="filter-btn" type="button" data-filter="first">First / Co-First (5)</button>
+          <button class="filter-btn" type="button" data-filter="published">Published (2)</button>
+          <button class="filter-btn" type="button" data-filter="preprint">Preprints (6)</button>
+        </div>
+
+        <div class="pub-list">
+          <!-- 1. HarnessForge (EMNLP 2026 Oral + SAC Highlight) -->
+          <article class="pub-item" data-category="published first">
+            <div class="pub-thumb" data-title="HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems">
+              <span class="venue-badge">EMNLP 2026</span>
+              <img src="./assets/img/papers/harnessforge.jpg" alt="HarnessForge framework diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://aclanthology.org/2026.emnlp-main.1893/" target="_blank" rel="noopener">
+                  HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Mingju Chen</span>, Can Lv, Guibin Zhang, Heng Chang, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">EMNLP 2026 Main Conference</span>
+                <span class="award-pill">Oral</span>
+                <span class="award-pill">SAC Highlight Award</span>
+              </div>
+              <p class="pub-tldr">
+                A meta-adaptive framework that co-evolves coupled agent execution harnesses and reasoning policies via fault-guided tailoring and policy alignment.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://aclanthology.org/2026.emnlp-main.1893/" target="_blank" rel="noopener">ACL</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2606.01779" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/mingju-c/HarnessForge" target="_blank" rel="noopener">Code</a>
+                <a class="pub-link" href="https://huggingface.co/datasets/mingju0303/HarnessForge" target="_blank" rel="noopener">Dataset</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-harnessforge">BibTeX</button>
+              </div>
+              <div id="bib-harnessforge" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@inproceedings{chen-etal-2026-harnessforge,
+  title     = "{H}arness{F}orge: Joint Harness and Policy Evolution for Adaptive Agent Systems",
+  author    = "Chen, Mingju and Lv, Can and Zhang, Guibin and Chang, Heng and Zhou, Shiji",
+  booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+  month     = oct,
+  year      = "2026",
+  address   = "Budapest, Hungary",
+  publisher = "Association for Computational Linguistics",
+  url       = "https://aclanthology.org/2026.emnlp-main.1893/",
+  doi       = "10.18653/2026.emnlp-main.1893",
+  pages     = "43130--43155"
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. GEAR (EMNLP 2026 Oral) -->
+          <article class="pub-item" data-category="published">
+            <div class="pub-thumb" data-title="Mitigating False Credit Propagation: Probabilistic Graphical Reward Aggregation for Rubric-Based Reinforcement Learning">
+              <span class="venue-badge">EMNLP 2026</span>
+              <img src="./assets/img/papers/gear.png" alt="GEAR probabilistic graphical reward aggregation diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://aclanthology.org/2026.emnlp-main.1933/" target="_blank" rel="noopener">
+                  Mitigating False Credit Propagation: Probabilistic Graphical Reward Aggregation for Rubric-Based Reinforcement Learning
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Can Lv, <span class="me">Mingju Chen</span>, Heng Chang, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">EMNLP 2026 Main Conference</span>
+                <span class="award-pill">Oral</span>
+              </div>
+              <p class="pub-tldr">
+                Identifies False Credit Propagation in rubric-based RL and introduces GEAR, a dependency-aware probabilistic graphical framework for reward aggregation.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://aclanthology.org/2026.emnlp-main.1933/" target="_blank" rel="noopener">ACL</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2606.03361" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/LvCan926/GEAR" target="_blank" rel="noopener">Code</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-gear">BibTeX</button>
+              </div>
+              <div id="bib-gear" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@inproceedings{lv-etal-2026-mitigating,
+  title     = "Mitigating False Credit Propagation: Probabilistic Graphical Reward Aggregation for Rubric-Based Reinforcement Learning",
+  author    = "Lv, Can and Chen, Mingju and Chang, Heng and Zhou, Shiji",
+  booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+  month     = oct,
+  year      = "2026",
+  address   = "Budapest, Hungary",
+  publisher = "Association for Computational Linguistics",
+  url       = "https://aclanthology.org/2026.emnlp-main.1933/",
+  doi       = "10.18653/2026.emnlp-main.1933",
+  pages     = "43980--44003"
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. DeliverBench (Co-First) -->
+          <article class="pub-item" data-category="preprint first">
+            <div class="pub-thumb" data-title="DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects">
+              <span class="venue-badge preprint">arXiv 2026</span>
+              <img src="./assets/img/papers/deliverbench.png" alt="DeliverBench overview diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">
+                  DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Yumou Liu*, <span class="me">Mingju Chen*</span>, Zhoufutu Wen*, Qianyu Yang, Zijie Wang, Sihan Chen, et al., Xuanhe Zhou, Fan Wu
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">arXiv preprint arXiv:2611.03412, 2026</span>
+              </div>
+              <p class="pub-tldr">
+                Evaluates end-to-end project delivery across 11 realistic multi-stage professional projects reconstructed with 13 domain experts.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://deliverbench.github.io/" target="_blank" rel="noopener">Project</a>
+                <a class="pub-link" href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
+                <a class="pub-link" href="https://huggingface.co/datasets/deliverbench/DeliverBench" target="_blank" rel="noopener">Dataset</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-deliverbench">BibTeX</button>
+              </div>
+              <div id="bib-deliverbench" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@article{liu2026deliverbench,
+  title   = {DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects},
+  author  = {Liu, Yumou and Chen, Mingju and Wen, Zhoufutu and Yang, Qianyu and Wang, Zijie and Chen, Sihan and others},
+  journal = {arXiv preprint arXiv:2611.03412},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. RSIFlow (Co-First) -->
+          <article class="pub-item" data-category="preprint first">
+            <div class="pub-thumb" data-title="RSIFlow: Adaptive Self-Improvement Workflows with an Evolving Meta-Agent">
+              <span class="venue-badge preprint">arXiv 2026</span>
+              <img src="./assets/img/papers/rsiflow.png" alt="RSIFlow overview diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2610.21791" target="_blank" rel="noopener">
+                  RSIFlow: Adaptive Self-Improvement Workflows with an Evolving Meta-Agent
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Huan Zhang*, <span class="me">Mingju Chen*</span>, Can Lv, Dongxu Zhou, Sen Cui, Faguo Wu, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">arXiv preprint arXiv:2610.21791, 2026</span>
+              </div>
+              <p class="pub-tldr">
+                Couples adaptive workflow orchestration across model, harness, and artifact interventions with continual meta-agent skill distillation.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2610.21791" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/1HUAN1/RSI-Flow" target="_blank" rel="noopener">Code</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-rsiflow">BibTeX</button>
+              </div>
+              <div id="bib-rsiflow" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@article{zhang2026rsiflow,
+  title   = {RSIFlow: Adaptive Self-Improvement Workflows with an Evolving Meta-Agent},
+  author  = {Zhang, Huan and Chen, Mingju and Lv, Can and Zhou, Dongxu and Cui, Sen and Wu, Faguo and Zhou, Shiji},
+  journal = {arXiv preprint arXiv:2610.21791},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. AlignOPSD (Co-First, Listed 1st) -->
+          <article class="pub-item" data-category="preprint first">
+            <div class="pub-thumb" data-title="Beyond Timestamps: Decision-Aligned On-Policy Distillation for Long-Horizon Agents">
+              <span class="venue-badge preprint">arXiv 2026</span>
+              <img src="./assets/img/papers/alignopsd.png" alt="AlignOPSD framework diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2609.33391" target="_blank" rel="noopener">
+                  Beyond Timestamps: Decision-Aligned On-Policy Distillation for Long-Horizon Agents
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Mingju Chen*</span>, Can Lv*, Jinrong Liu, Huan Zhang, Heng Chang, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">arXiv preprint arXiv:2609.33391, 2026</span>
+              </div>
+              <p class="pub-tldr">
+                Resolves decision–timestamp mismatch in agentic on-policy distillation via thinking-state correspondence and semi-Markov hierarchical credit assignment.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2609.33391" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/mingju-c/Align-OPSD" target="_blank" rel="noopener">Code</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-alignopsd">BibTeX</button>
+              </div>
+              <div id="bib-alignopsd" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@article{chen2026beyond,
+  title   = {Beyond Timestamps: Decision-Aligned On-Policy Distillation for Long-Horizon Agents},
+  author  = {Chen, Mingju and Lv, Can and Liu, Jinrong and Zhang, Huan and Chang, Heng and Zhou, Shiji},
+  journal = {arXiv preprint arXiv:2609.33391},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. TRCA -->
+          <article class="pub-item" data-category="preprint">
+            <div class="pub-thumb" data-title="TRCA: Transition-wise Rubric Credit Assignment for Long-horizon LLM Agents">
+              <span class="venue-badge preprint">arXiv 2026</span>
+              <img src="./assets/img/papers/trca.png" alt="TRCA overview diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2608.16156" target="_blank" rel="noopener">
+                  TRCA: Transition-wise Rubric Credit Assignment for Long-horizon LLM Agents
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Huan Zhang, <span class="me">Mingju Chen</span>, Dongxu Zhou, Can Lv, Heng Chang, Sen Cui, Faguo Wu, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">arXiv preprint arXiv:2608.16156, 2026</span>
+              </div>
+              <p class="pub-tldr">
+                Converts action-induced state transitions into bounded step-level rubric rewards to provide dense credit assignment during early RL training.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2608.16156" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/1HUAN1/TRCA" target="_blank" rel="noopener">Code</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-trca">BibTeX</button>
+              </div>
+              <div id="bib-trca" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@article{zhang2026trca,
+  title   = {TRCA: Transition-wise Rubric Credit Assignment for Long-horizon LLM Agents},
+  author  = {Zhang, Huan and Chen, Mingju and Zhou, Dongxu and Lv, Can and Chang, Heng and Cui, Sen and Wu, Faguo and Zhou, Shiji},
+  journal = {arXiv preprint arXiv:2608.16156},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. All-Mem -->
+          <article class="pub-item" data-category="preprint">
+            <div class="pub-thumb" data-title="All-Mem: Agentic Lifelong Memory via Dynamic Topology Evolution">
+              <span class="venue-badge preprint">arXiv 2026</span>
+              <img src="./assets/img/papers/allmem.png" alt="All-Mem topology consolidation diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2603.19595" target="_blank" rel="noopener">
+                  All-Mem: Agentic Lifelong Memory via Dynamic Topology Evolution
+                </a>
+              </h3>
+              <p class="pub-authors">
+                Can Lv, Heng Chang, Shengyu Tao, <span class="me">Mingju Chen</span>, Zhaoxin Fan, Ziwei Zhang, Yuchen Guo, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">arXiv preprint arXiv:2603.19595, 2026</span>
+              </div>
+              <p class="pub-tldr">
+                Decouples online memory ingestion from offline topology consolidation (split, merge, update) for budgeted lifelong agent retrieval.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2603.19595" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/LvCan926/All-Mem" target="_blank" rel="noopener">Code</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-allmem">BibTeX</button>
+              </div>
+              <div id="bib-allmem" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@article{lv2026allmem,
+  title   = {All-Mem: Agentic Lifelong Memory via Dynamic Topology Evolution},
+  author  = {Lv, Can and Chang, Heng and Tao, Shengyu and Chen, Mingju and Fan, Zhaoxin and Zhang, Ziwei and Guo, Yuchen and Zhou, Shiji},
+  journal = {arXiv preprint arXiv:2603.19595},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. A-MapReduce (Co-First, Listed 1st) -->
+          <article class="pub-item" data-category="preprint first">
+            <div class="pub-thumb" data-title="A-MapReduce: Executing Wide Search via Agentic MapReduce">
+              <span class="venue-badge preprint">arXiv 2026</span>
+              <img src="./assets/img/papers/amapreduce.png" alt="A-MapReduce agentic framework diagram" loading="lazy" />
+            </div>
+            <div class="pub-body">
+              <h3 class="pub-title">
+                <a href="https://arxiv.org/abs/2602.01331" target="_blank" rel="noopener">
+                  A-MapReduce: Executing Wide Search via Agentic MapReduce
+                </a>
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Mingju Chen*</span>, Guibin Zhang*, Heng Chang, Xiao Wang, Shiji Zhou
+              </p>
+              <div class="pub-venue-row">
+                <span class="pub-venue-name">arXiv preprint arXiv:2602.01331, 2026</span>
+              </div>
+              <p class="pub-tldr">
+                Formulates wide-search tasks as structured parallel Agentic MapReduce enhanced with experiential memory distillation.
+              </p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://arxiv.org/abs/2602.01331" target="_blank" rel="noopener">arXiv</a>
+                <a class="pub-link" href="https://github.com/mingju-c/AMapReduce" target="_blank" rel="noopener">Code</a>
+                <button class="pub-link bibtex-toggle" type="button" data-target="bib-amapreduce">BibTeX</button>
+              </div>
+              <div id="bib-amapreduce" class="bibtex-box">
+                <button class="bibtex-copy" type="button">Copy</button>
+                <pre>@article{chen2026amapreduce,
+  title   = {A-MapReduce: Executing Wide Search via Agentic MapReduce},
+  author  = {Chen, Mingju and Zhang, Guibin and Chang, Heng and Wang, Xiao and Zhou, Shiji},
+  journal = {arXiv preprint arXiv:2602.01331},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <ul class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-period">2026.06 – Present</span>
+            <div>
+              <div class="timeline-org">Humanlaya <span class="cn-sub">Data Algorithm Engineer</span></div>
+              <div class="timeline-detail">数据算法工程师 · Agent evaluation benchmarks &amp; synthetic data pipelines for long-horizon professional tasks.</div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-period">2026.04 – 2026.06</span>
+            <div>
+              <div class="timeline-org">Shopee <span class="cn-sub">AI Algorithm Application Engineer Intern</span></div>
+              <div class="timeline-detail">AI算法应用工程师（实习） · Applied LLM &amp; agent algorithm engineering.</div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Education</h2>
+        </div>
+        <ul class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-period">2025 – Present</span>
+            <div>
+              <div class="timeline-org">Beihang University (BUAA) <span class="cn-sub">北京航空航天大学</span></div>
+              <div class="timeline-detail">M.S. in Artificial Intelligence, School of Artificial Intelligence (人工智能学院)</div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-period">2021 – 2025</span>
+            <div>
+              <div class="timeline-org">Ocean University of China (OUC) <span class="cn-sub">中国海洋大学</span></div>
+              <div class="timeline-detail">B.S. in Information and Computing Science, School of Mathematical Sciences (数学科学学院 · 信息与计算科学)</div>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <span>&copy; 2026 Mingju Chen (陈铭举)</span>
+        <span>Last updated Dec 2026 · Inspired by <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a></span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Figure Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Paper figure preview">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <span id="lightbox-title"></span>
+        <button id="lightbox-close" class="lightbox-close" type="button">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

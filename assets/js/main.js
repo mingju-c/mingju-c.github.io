@@ -43,19 +43,7 @@
     });
   }
 
-  // 4. Copy Xiaohongshu handle on click (while also supporting link)
-  const xhsBtn = document.getElementById('xhs-pill');
-  if (xhsBtn) {
-    xhsBtn.addEventListener('click', () => {
-      const handle = xhsBtn.getAttribute('data-handle');
-      if (navigator.clipboard && handle) {
-        navigator.clipboard.writeText(handle).catch(() => {});
-        showToast('已复制小红书昵称：' + handle);
-      }
-    });
-  }
-
-  // 5. Publication filters
+  // 4. Publication filters
   const filterBtns = document.querySelectorAll('.filter-btn');
   const pubItems = document.querySelectorAll('.pub-item');
   filterBtns.forEach((btn) => {

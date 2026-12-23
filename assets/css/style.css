@@ -241,37 +241,6 @@ strong {
   fill: currentColor;
 }
 
-.xhs-pill {
-  margin-top: 10px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px dashed var(--border-strong);
-  background: transparent;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.xhs-pill:hover {
-  color: #e03e4d;
-  border-color: rgba(224, 62, 77, 0.45);
-  background: rgba(224, 62, 77, 0.05);
-  text-decoration: none;
-}
-
-.xhs-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #ff2442;
-  display: inline-block;
-  flex-shrink: 0;
-}
-
 /* ==========================================================================
    Right Main Content
    ========================================================================== */
